@@ -1,4 +1,4 @@
-const CACHE='dandan-pocket-v9-territory-renewal';
+const CACHE='dandan-pocket-v9-territory-renewal-territory-route';
 const ASSETS=['./index.html','./pocket-poker.html','./pocket-territory.html','./pocket-drop.html'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(a=>new Request(new URL(a,self.registration.scope),{cache:'reload'})));await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('dandan-pocket-')&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
