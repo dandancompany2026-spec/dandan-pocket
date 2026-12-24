@@ -24,14 +24,14 @@ main{max-width:500px;margin:auto;padding:8px}h1{text-align:center;font-size:22px
 body{background:#dce6ec;color:#26394a}main{max-width:500px;padding:8px}.upper,.lower{border:4px solid #354553;border-radius:16px;padding:8px;background:#e9f4fb;margin-bottom:8px}.lower{background:#f8f3de}.game{height:calc(var(--step)*7 + 132px);--step:min(51px,calc((100vw - 64px)/6));--ball:calc(var(--step) - 3px);border-color:#354553}#board{grid-template-columns:repeat(6,var(--ball));grid-template-rows:repeat(7,var(--ball));width:calc(var(--step)*6 - 3px);height:auto}.cell,.ball{width:var(--ball);height:var(--ball)}#dangerLine{top:calc(var(--step)*7 + 8px)}#columnAnchor{height:124px;width:64px}.player{width:64px}.player img{width:54px;height:54px}.held{bottom:80px;flex-direction:row;flex-wrap:wrap;justify-content:center;width:64px;gap:0}.held .ball{width:20px;height:20px;font-size:12px;border-width:1px}.arrow{height:20px;font-size:18px}.back{display:block;text-align:center;padding:12px;color:#26394a}.controls button{touch-action:manipulation}.char{height:66px}.char img{width:54px;height:54px}h1{font-size:20px}.help{font-size:12px}
 
 html,body{height:100%;overflow:hidden}main{height:100vh;height:100dvh;max-width:500px;display:grid;grid-template-rows:auto minmax(0,1.45fr) minmax(0,1fr);gap:6px;padding:6px;overflow:hidden}h1{grid-row:1;font-size:clamp(12px,3.7vw,18px);margin:0;line-height:1.3}.upper{grid-row:2;min-height:0;margin:0;padding:4px;display:flex;justify-content:center;align-items:stretch;container-type:size}.lower{grid-row:3;min-height:0;margin:0;padding:5px;display:flex;flex-direction:column;gap:4px;overflow:auto}.game{width:100%;height:100%;--step:min(51px,calc((100cqw - 14px)/6),calc((100cqh - 64px)/7));--ball:calc(var(--step) - 3px);border-width:0;background:transparent}#board{top:3px}.ball{font-size:calc(var(--ball)*.55);border-width:2px}#dangerLine{top:calc(var(--step)*7 + 5px);left:6px;right:6px;border-width:2px}#dangerLine span{top:-17px;font-size:9px;border-width:1px;padding:1px 4px}#columnAnchor{height:57px;width:calc(var(--step));bottom:0}.player{width:100%}.player img{width:30px;height:30px;border-width:2px}.arrow{font-size:12px;height:12px}.held{bottom:42px;width:100%;gap:0}.held .ball{width:12px;height:12px;font-size:8px;border-width:1px;box-shadow:none}.top{flex-shrink:0}.box{border-width:2px;padding:2px;font-size:12px;line-height:1.15}.char{height:40px;min-height:40px;margin:0;border-width:2px;padding:2px;gap:4px}.char img{width:34px;height:34px}.speech{font-size:11px;line-height:1.2}.controls{margin:0;gap:4px;flex-shrink:0}.controls button{border-width:2px;padding:7px 2px;font-size:13px;min-height:40px}.msg{margin:0;border-width:2px;padding:3px;font-size:11px;line-height:1.2}.msg button{font-size:12px!important;padding:3px 8px!important;margin-top:2px!important;border-width:2px}.help{display:none}.back{padding:2px;font-size:11px;margin-top:auto}.upper,.lower{border-width:3px} 
-#menu{position:absolute;inset:6px;max-width:488px;margin:auto;display:grid;grid-template-rows:1fr 1.3fr;gap:6px;background:#dce6ec;z-index:10}#menu[hidden]{display:none}.menuTop,.menuBottom{border:3px solid #354553;border-radius:16px;padding:10px;background:#e9f4fb;text-align:center;min-height:0;overflow:auto}.menuTop h2{font-size:20px;margin:4px}.menuBottom{background:#f8f3de;display:flex;flex-direction:column;gap:5px}.menuBottom button,.nav button{background:white;border:2px solid #111;font-size:13px;padding:6px;min-height:32px}.menuBottom button:first-child{background:#ffe16b}.nav{display:flex;gap:4px;margin-top:auto}.nav button{flex:1}.nav button:disabled{opacity:.5}#levelBadge{position:absolute;right:4px;top:4px;z-index:5;background:#fff1b6;border:2px solid #354553;border-radius:7px;padding:3px;font-weight:bold;font-size:11px;pointer-events:none}#levelBadge[hidden]{display:none}#levelFlash{position:absolute;inset:0;display:grid;place-items:center;z-index:8;pointer-events:none;font-size:clamp(24px,7vw,42px);font-weight:900;color:#fff;text-shadow:0 2px 4px #222;background:#25374688}#levelFlash[hidden]{display:none}</style></head><body><main>
+#menu{position:absolute;inset:6px;max-width:488px;margin:auto;display:grid;grid-template-rows:1fr 1.3fr;gap:6px;background:#dce6ec;z-index:10}#menu[hidden]{display:none}.menuTop,.menuBottom{border:3px solid #354553;border-radius:16px;padding:10px;background:#e9f4fb;text-align:center;min-height:0;overflow:auto}.menuTop h2{font-size:20px;margin:4px}.menuBottom{background:#f8f3de;display:flex;flex-direction:column;gap:5px}.menuBottom button,.nav button{background:white;border:2px solid #111;font-size:13px;padding:6px;min-height:32px}.menuBottom button:first-child{background:#ffe16b}.nav{display:flex;gap:4px;margin-top:auto}.nav button{flex:1}.nav button:disabled{opacity:.5}#levelBadge{position:absolute;right:4px;top:4px;z-index:5;background:#fff1b6;border:2px solid #354553;border-radius:7px;padding:3px;font-weight:bold;font-size:11px;pointer-events:none}#levelBadge[hidden]{display:none}#levelFlash{position:absolute;inset:0;display:grid;place-items:center;z-index:8;pointer-events:none;font-size:clamp(24px,7vw,42px);font-weight:900;color:#fff;text-shadow:0 2px 4px #222;background:#25374688}#levelFlash[hidden]{display:none}#resultPanel{position:absolute;inset:0;z-index:9;background:#e9f4fbf5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;text-align:center;overflow:auto}#resultPanel[hidden]{display:none}#resultPanel button{width:min(100%,260px);border-width:2px;font-size:14px;padding:8px;background:white}#resultPanel button:first-of-type{background:#ffe16b}</style></head><body><main>
 <h1>💥 ダンダンドロップ <small id="modeTitle"></small></h1>
 <section class="lower"><div class="top"><div class="box">SCORE<br><span id="score">0</span></div><div class="box"><span id="midLabel">のこり</span><br><span id="remain">30</span><span id="unit">手</span></div><div class="box"><span id="rightLabel">BEST</span><br><span id="bestScore">0</span></div></div>
 <div class="char"><img id="support"><div class="speech" id="speech">すっとばし男「取って、投げ返すぜ！」</div></div>
 <div class="controls"><button class="move" onclick="move(-1)">◀ 左</button><button class="grab" onclick="action()">✊ 取る / 投げる</button><button class="move" onclick="move(1)">右 ▶</button></div>
 <div class="msg" id="msg">玉をさばけ！ 数手ごとに新しい段が迫ってくるぞ！</div>
 <div class="help">30手でどこまで点を伸ばせるか挑戦！ 3個消し、4個以上の同時消し、連鎖、ALL CLEARで高得点。L字は直線部分が3個以上の時だけ消える。</div>
-<div class="nav"><button onclick="saveQuit()">保存・メニュー</button><button id="soundBtn" onclick="toggleSound()">音 ON</button></div></section><section class="upper"><div class="game" id="game"><div id="board"></div><div id="levelBadge" hidden></div><div id="levelFlash" hidden></div><div id="dangerLine"><span>⚠ DANGER LINE</span></div>
+<div class="nav"><button onclick="saveQuit()">保存・メニュー</button><button id="soundBtn" onclick="toggleSound()">音 ON</button></div></section><section class="upper"><div class="game" id="game"><div id="board"></div><div id="resultPanel" hidden><strong id="resultTitle"></strong><div id="resultScore"></div><button id="retryBtn" onclick="retryRun()">もう一度挑戦</button><button id="freshBtn" onclick="newLevelRun()">レベル1から</button><button onclick="saveQuit()">メニューへ戻る</button></div><div id="levelBadge" hidden></div><div id="levelFlash" hidden></div><div id="dangerLine"><span>⚠ DANGER LINE</span></div>
 <div id="columnAnchor">
   <div class="held" id="held"></div>
   <div class="player"><div class="arrow">▲</div><img id="hero"></div>
@@ -48,17 +48,22 @@ function tone(freq,duration=.09,delay=0,type='sine'){if(!soundOn)return;try{audi
 function toggleSound(){soundOn=!soundOn;localStorage.setItem('dropSound',soundOn?'on':'off');updateSound();tone(660)}
 function updateSound(){for(const id of ['soundBtn','menuSound'])document.getElementById(id).textContent='音 '+(soundOn?'ON':'OFF')}
 function snapshot(){return {grid:grid.map(r=>r.slice()),col,hand:hand.slice(),score,level,turns,addEvery,removed}}
-function persist(){if(mode!=='level')return;try{localStorage.setItem(SAVE,JSON.stringify({state:gameOver?checkpoint:snapshot(),checkpoint}));}catch(e){alert('保存できませんでした。空き容量を確認してください。');return false}return true}
-function readSave(){try{return JSON.parse(localStorage.getItem(SAVE)||'null')}catch(e){return null}}
+function persist(){if(mode!=='level')return;try{if(gameOver&&validState(checkpoint)&&checkpoint.grid[R-1].some(x=>x!=null)){let v=checkpoint,colors=Math.min(5,3+Math.floor((v.level-1)/5)),rows=Math.min(5,2+Math.floor((v.level-1)/4));checkpoint={...v,grid:Array.from({length:R},(_,r)=>Array.from({length:C},()=>r<rows?Math.floor(Math.random()*colors):null)),hand:[],col:2,turns:0,removed:0};}localStorage.setItem(SAVE,JSON.stringify({state:gameOver?checkpoint:snapshot(),checkpoint}));}catch(e){alert('保存できませんでした。空き容量を確認してください。');return false}return true}
+function validState(v){return !!v&&Array.isArray(v.grid)&&v.grid.length===R&&v.grid.every(r=>Array.isArray(r)&&r.length===C&&r.every(x=>x===null||Number.isInteger(x)&&x>=0&&x<5))&&Array.isArray(v.hand)&&v.hand.every(x=>Number.isInteger(x)&&x>=0&&x<5)&&Number.isInteger(v.level)&&v.level>=1&&Number.isInteger(v.col)&&v.col>=0&&v.col<C&&Number.isFinite(v.score)&&Number.isFinite(v.turns)}
+function readSave(){try{let v=JSON.parse(localStorage.getItem(SAVE)||'null');if(!v)return null;let state=validState(v.state)?v.state:v.checkpoint;if(!validState(state))return null;return {state,checkpoint:validState(v.checkpoint)?v.checkpoint:state}}catch(e){return null}}
+function clearEnd(){gameOver=false;busy=false;clearing=false;chain=0;document.getElementById('resultPanel').hidden=true;document.getElementById('levelFlash').hidden=true;document.querySelectorAll('.controls button').forEach(b=>b.disabled=false)}
+function showEnd(title){document.getElementById('resultTitle').textContent=title;document.getElementById('resultScore').textContent='SCORE '+score+(mode==='level'?' ／ LEVEL '+level:'');document.getElementById('retryBtn').textContent=mode==='level'?'同じレベルから再挑戦':'もう一度挑戦';document.getElementById('freshBtn').hidden=mode!=='level';document.getElementById('resultPanel').hidden=false;document.querySelectorAll('.controls button').forEach(b=>b.disabled=true)}
+function retryRun(){if(mode==='level')retryLevel();else init()}
+
 function menu(){document.getElementById('menu').hidden=false;let v=readSave();document.getElementById('continueBtn').disabled=!v;document.getElementById('continueBtn').textContent=v?'つづきから LEVEL '+v.state.level:'つづきから（記録なし）';document.getElementById('record').textContent='最高到達 LEVEL '+(localStorage.getItem(HIGH)||0)+' ／ 30手 BEST '+(localStorage.getItem('dandanDropBest30')||0);updateSound()}
 function saveQuit(){if(busy)return;if(mode==='level'&&persist()===false)return;menu()}
 function resetProgress(){if(confirm('レベル進行をリセットしますか？ 最高記録は残ります。')){localStorage.removeItem(SAVE);menu()}}
 function start30(){mode='30';document.getElementById('menu').hidden=true;init();tone(440)}
 function newLevelRun(){if(readSave()&&!confirm('現在のレベル進行を上書きしますか？'))return;mode='level';level=1;score=0;document.getElementById('menu').hidden=true;startLevel()}
-function startLevel(){removed=0;turns=0;chain=0;hand=[];gameOver=false;busy=false;col=2;addEvery=Math.max(4,8-Math.floor((level-1)/3));grid=Array.from({length:R},()=>Array(C).fill(null));let colors=Math.min(5,3+Math.floor((level-1)/5)),rows=Math.min(5,2+Math.floor((level-1)/4));for(let r=0;r<rows;r++)for(let c=0;c<C;c++)grid[r][c]=Math.floor(Math.random()*colors);checkpoint=snapshot();localStorage.setItem(HIGH,Math.max(level,+(localStorage.getItem(HIGH)||0)));persist();say('すっとばし男「全部すっとばすぜ！」',0);document.getElementById('msg').textContent='LEVEL '+level+' ／ 30個消してクリア！';render()}
-function restore(v){Object.assign(window,{});grid=v.grid.map(r=>r.slice());col=v.col;hand=v.hand.slice();score=v.score;level=v.level;turns=v.turns;addEvery=Math.max(4,8-Math.floor((level-1)/3));removed=v.removed||0;busy=false;gameOver=false;chain=0;document.getElementById('msg').textContent='LEVEL '+level+' ／ 30個消してクリア！';render()}
-function resumeLevel(){let v=readSave();if(!v)return;mode='level';checkpoint=v.checkpoint;document.getElementById('menu').hidden=true;restore(v.state);if(grid.flat().filter(x=>x!=null).length<6){addCeilingRow();persist()}}
-function retryLevel(){restore(checkpoint);persist()}
+function startLevel(){clearEnd();removed=0;turns=0;chain=0;hand=[];gameOver=false;busy=false;col=2;addEvery=Math.max(4,8-Math.floor((level-1)/3));grid=Array.from({length:R},()=>Array(C).fill(null));let colors=Math.min(5,3+Math.floor((level-1)/5)),rows=Math.min(5,2+Math.floor((level-1)/4));for(let r=0;r<rows;r++)for(let c=0;c<C;c++)grid[r][c]=Math.floor(Math.random()*colors);checkpoint=snapshot();localStorage.setItem(HIGH,Math.max(level,+(localStorage.getItem(HIGH)||0)));persist();say('すっとばし男「全部すっとばすぜ！」',0);document.getElementById('msg').textContent='LEVEL '+level+' ／ 30個消してクリア！';render()}
+function restore(v){clearEnd();grid=v.grid.map(r=>r.slice());col=v.col;hand=v.hand.slice();score=v.score;level=v.level;turns=v.turns;addEvery=Math.max(4,8-Math.floor((level-1)/3));removed=v.removed||0;busy=false;gameOver=false;chain=0;document.getElementById('msg').textContent='LEVEL '+level+' ／ 30個消してクリア！';render()}
+function resumeLevel(){let v=readSave();if(!v)return;mode='level';checkpoint=v.checkpoint;document.getElementById('menu').hidden=true;if(JSON.stringify(v.state)===JSON.stringify(v.checkpoint)&&v.state.grid[R-1].some(x=>x!=null)){retryLevel();return;}restore(v.state);say('すっとばし男「続きからいくぜ！」',0);if(grid.flat().filter(x=>x!=null).length<6){addCeilingRow();persist()}}
+function retryLevel(){if(validState(checkpoint)){let v=checkpoint; if(v.grid[R-1].some(x=>x!=null)){level=v.level;score=v.score;startLevel()}else{restore(v);say('すっとばし男「もう一度いくぜ！」',0);persist()}}else startLevel()}
 function levelClear(){
  const gained=Math.floor(removed/30);if(!gained)return;
  removed%=30;level+=gained;turns=0;addEvery=Math.max(4,8-Math.floor((level-1)/3));
@@ -69,6 +74,7 @@ function levelClear(){
  document.getElementById('msg').textContent='LEVEL UP！ '+level+' ／ 次の30個へ！';render();
 }
 function init(){
+ clearEnd();checkpoint=null;
  level=1;removed=0;score=0;turns=0;chain=0;hand=[];gameOver=false;clearing=false;busy=false;col=2;addEvery=8;
  grid=Array.from({length:R},()=>Array(C).fill(null));
  // Easy opening: 3 colours and 3 rows.
@@ -105,7 +111,7 @@ function action(){
  maybeAddRow();persist();
  }else{
    let color=hand[0];
-   let empty=0;for(let r=0;r<R;r++)if(grid[r][col]==null)empty++;
+   let empty=R-1-bottom(col);
    if(empty<hand.length){say('チョンボ部長「いやはや、その列には全部入りませんなぁ」',6);return}
    while(hand.length){
      let r=bottom(col),put=r+1;
@@ -213,6 +219,7 @@ function finishScoreAttack(){
  let old=+(localStorage.getItem('dandanDropBest30')||0),isBest=score>old;
  if(isBest)localStorage.setItem('dandanDropBest30',score);
  say(isBest?'すっとばし男「ハイスコア更新だぜっ!!」':'尾取さん「あらぁ〜♪ おつかれさま」',isBest?0:5);
+ showEnd('30手終了！');
  document.getElementById('msg').innerHTML=
  `🏁 30手終了！　SCORE <b>${score}</b>${isBest?'　🏆 NEW BEST！':''}<br>`+
  `<button onclick="init()" style="margin-top:7px;padding:9px 18px">もう一度 ▶</button>`;
@@ -248,7 +255,7 @@ function addCeilingRow(){
  render();
 }
 function endGame(){
- gameOver=true;busy=false;tone(150,.3);
+ gameOver=true;busy=false;tone(150,.3);showEnd('GAME OVER');
  say(`フエッティー「DANGER LINEを越えちゃいました〜！ SCORE ${score}です！」`,4);
  document.getElementById('msg').innerHTML=`💥 GAME OVER　SCORE <b>${score}</b><br>玉がDANGER LINEを越えた！<br><button onclick="retryLevel()" style="margin-top:6px;padding:8px 16px">↻ 同じレベルから</button>`;
 }
